@@ -1,0 +1,142 @@
+[
+  {
+    "order_id": 1,
+    "sample_id": 7,
+    "customer_name": "한지민",
+    "quantity": 6,
+    "status": "PRODUCING"
+  },
+  {
+    "order_id": 2,
+    "sample_id": 7,
+    "customer_name": "김철수",
+    "quantity": 11,
+    "status": "CONFIRMED"
+  },
+  {
+    "order_id": 3,
+    "sample_id": 8,
+    "customer_name": "장미란",
+    "quantity": 26,
+    "status": "PRODUCING"
+  },
+  {
+    "order_id": 4,
+    "sample_id": 3,
+    "customer_name": "김철수",
+    "quantity": 43,
+    "status": "RELEASE"
+  },
+  {
+    "order_id": 5,
+    "sample_id": 5,
+    "customer_name": "장미란",
+    "quantity": 36,
+    "status": "RESERVED"
+  },
+  {
+    "order_id": 6,
+    "sample_id": 2,
+    "customer_name": "윤서연",
+    "quantity": 42,
+    "status": "PRODUCING"
+  },
+  {
+    "order_id": 7,
+    "sample_id": 6,
+    "customer_name": "최수진",
+    "quantity": 14,
+    "status": "PRODUCING"
+  },
+  {
+    "order_id": 8,
+    "sample_id": 8,
+    "customer_name": "윤서연",
+    "quantity": 45,
+    "status": "RELEASE"
+  },
+  {
+    "order_id": 9,
+    "sample_id": 8,
+    "customer_name": "오세훈",
+    "quantity": 33,
+    "status": "PRODUCING"
+  },
+  {
+    "order_id": 10,
+    "sample_id": 7,
+    "customer_name": "정지훈",
+    "quantity": 13,
+    "status": "RELEASE"
+  },
+  {
+    "order_id": 11,
+    "sample_id": 6,
+    "customer_name": "박민수",
+    "quantity": 12,
+    "status": "REJECTED"
+  },
+  {
+    "order_id": 12,
+    "sample_id": 6,
+    "customer_name": "오세훈",
+    "quantity": 4,
+    "status": "REJECTED"
+  },
+  {
+    "order_id": 13,
+    "sample_id": 1,
+    "customer_name": "김철수",
+    "quantity": 4,
+    "status": "REJECTED"
+  },
+  {
+    "order_id": 14,
+    "sample_id": 9,
+    "customer_name": "정지훈",
+    "quantity": 46,
+    "status": "PRODUCING"
+  },
+  {
+    "order_id": 15,
+    "sample_id": 7,
+    "customer_name": "오세훈",
+    "quantity": 17,
+    "status": "CONFIRMED"
+  },
+  {
+    "order_id": 16,
+    "sample_id": 9,
+    "customer_name": "이영희",
+    "quantity": 26,
+    "status": "REJECTED"
+  },
+  {
+    "order_id": 17,
+    "sample_id": 2,
+    "customer_name": "장미란",
+    "quantity": 45,
+    "status": "REJECTED"
+  },
+  {
+    "order_id": 18,
+    "sample_id": 9,
+    "customer_name": "윤서연",
+    "quantity": 37,
+    "status": "PRODUCING"
+  },
+  {
+    "order_id": 19,
+    "sample_id": 9,
+    "customer_name": "윤서연",
+    "quantity": 33,
+    "status": "CONFIRMED"
+  },
+  {
+    "order_id": 20,
+    "sample_id": 4,
+    "customer_name": "김철수",
+    "quantity": 33,
+    "status": "PRODUCING"
+  }
+]

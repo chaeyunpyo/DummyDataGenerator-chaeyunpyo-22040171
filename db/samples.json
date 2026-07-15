@@ -1,0 +1,72 @@
+[
+  {
+    "sample_id": 1,
+    "name": "타액 샘플",
+    "avg_production_time_min": 258,
+    "yield_rate": 0.75,
+    "stock_quantity": 96
+  },
+  {
+    "sample_id": 2,
+    "name": "골수 샘플",
+    "avg_production_time_min": 259,
+    "yield_rate": 0.55,
+    "stock_quantity": 1
+  },
+  {
+    "sample_id": 3,
+    "name": "혈액 샘플",
+    "avg_production_time_min": 68,
+    "yield_rate": 0.55,
+    "stock_quantity": 20
+  },
+  {
+    "sample_id": 4,
+    "name": "타액 샘플",
+    "avg_production_time_min": 287,
+    "yield_rate": 0.85,
+    "stock_quantity": 83
+  },
+  {
+    "sample_id": 5,
+    "name": "타액 샘플",
+    "avg_production_time_min": 59,
+    "yield_rate": 0.95,
+    "stock_quantity": 0
+  },
+  {
+    "sample_id": 6,
+    "name": "소변 샘플",
+    "avg_production_time_min": 50,
+    "yield_rate": 0.8,
+    "stock_quantity": 13
+  },
+  {
+    "sample_id": 7,
+    "name": "혈액 샘플",
+    "avg_production_time_min": 178,
+    "yield_rate": 0.86,
+    "stock_quantity": 14
+  },
+  {
+    "sample_id": 8,
+    "name": "DNA 샘플",
+    "avg_production_time_min": 65,
+    "yield_rate": 0.91,
+    "stock_quantity": 52
+  },
+  {
+    "sample_id": 9,
+    "name": "DNA 샘플",
+    "avg_production_time_min": 282,
+    "yield_rate": 0.57,
+    "stock_quantity": 28
+  },
+  {
+    "sample_id": 10,
+    "name": "조직 샘플",
+    "avg_production_time_min": 46,
+    "yield_rate": 0.73,
+    "stock_quantity": 31
+  }
+]
